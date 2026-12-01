@@ -1,4 +1,4 @@
 interface:
   display_name: "Diary Coach"
-  short_description: "逐段批改英语日记，解释修改并保留原意与表达风格"
+  short_description: "逐段批改英语日记，解释修改并给出更地道的表达建议"
   default_prompt: "Use $diary-coach to review my English diary paragraph by paragraph."
